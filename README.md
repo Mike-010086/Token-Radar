@@ -38,5 +38,4 @@ snapshot write the same bytes.
 - `lib/model.ts` — the snapshot reader, the peer-multiple pricing, the board.
 - `lib/farm.ts` — the per-protocol farm plans, from category, chains, TVL and age.
 - `dashboard/` — the static page (board, filters, detail view, the model, the comparables).
-- `screenshots/` — the board, a detail view and a filtered view, rendered from this dashboard.
 - `vendor/makefun-board.ts` — make.fun's dossier library, as the kit ships it.
